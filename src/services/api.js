@@ -15,8 +15,8 @@ export const fetchUsers = async () => {
 };
 
 /**
- * Fetch all posts from the API
- * @returns {Promise<Array>} Array of posts
+
+ * @returns {Promise<Array>} 
  */
 export const fetchPosts = async () => {
   const response = await fetch(`${BASE_URL}/posts`);
@@ -27,8 +27,7 @@ export const fetchPosts = async () => {
 };
 
 /**
- * Fetch all comments from the API
- * @returns {Promise<Array>} Array of comments
+ * @returns {Promise<Array>}
  */
 export const fetchComments = async () => {
   const response = await fetch(`${BASE_URL}/comments`);
@@ -39,8 +38,7 @@ export const fetchComments = async () => {
 };
 
 /**
- * Fetch all data in parallel
- * @returns {Promise<Object>} Object containing users, posts, and comments
+ * @returns {Promise<Object>}
  */
 export const fetchAllData = async () => {
   const [users, posts, comments] = await Promise.all([
